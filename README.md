@@ -2,6 +2,8 @@
 
 Software Engineering student at Ostim Technical University (expected 2027), based in Ankara, Turkey. I work on computer vision and deep learning, and I build mobile apps with Flutter and React Native.
 
+**Portfolio website (EN/TR):** [hacersakiroglu.github.io/cv_sitesi](https://hacersakiroglu.github.io/cv_sitesi/)
+
 ## What I'm working on
 
 - **Park-AI**: a mobile app that shows which parking blocks are free, using a YOLO model for detection (in development)
@@ -26,4 +28,5 @@ Software Engineering student at Ostim Technical University (expected 2027), base
 
 ## Contact
 
-sakirogluhacer@gmail.com
+- Website: [hacersakiroglu.github.io/cv_sitesi](https://hacersakiroglu.github.io/cv_sitesi/)
+- E-mail: sakirogluhacer@gmail.com
