@@ -14,7 +14,7 @@ Software Engineering student at Ostim Technical University (expected 2027), base
 | Project | What it is | Stack |
 |---|---|---|
 | [road-surface-warning](https://github.com/hacersakiroglu/road-surface-warning) | Road surface classification (dry / wet / snow / ice) with a leakage-free block split of the WRD dataset; baseline reaches 92.9% accuracy, macro F1 0.929 on the test set | Python, Ultralytics, scikit-learn, Google Colab |
-| [vehicle-detection](https://github.com/hacersakiroglu/vehicle-detection) | Multi-class vehicle detection and tracking with a custom-trained YOLOv8 (81.3% mAP@0.5 on the test set) | Python, Ultralytics, Roboflow, ByteTrack |
+| [vehicle-detection](https://github.com/hacersakiroglu/vehicle-detection) | Multi-class vehicle detection on self-annotated web images with Roboflow 3.0 models (81.9% mAP@50 on 4 classes, 59.5% on 5 classes) | Roboflow |
 | [Park-AI](https://github.com/hacersakiroglu/Park-AI) | Parking occupancy app with photo-based spot detection, maps, analytics and role-based login | React Native, Expo, TypeScript, Firebase |
 | [hava_durumu](https://github.com/hacersakiroglu/hava_durumu) | Weather app that finds your city from device location and shows the forecast in Turkish | Flutter, Dart, Dio |
 | [flutter_zikirmatik](https://github.com/hacersakiroglu/flutter_zikirmatik) | Digital counter app | Flutter, Dart |
