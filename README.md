@@ -21,11 +21,11 @@ Software Engineering student at Ostim Technical University (expected 2027), base
 
 ## Tech
 
-**Languages:** Python, Dart, TypeScript, SQL (basic)
-**Computer vision:** YOLOv8, Ultralytics, OpenCV, NumPy, Roboflow
-**ML tooling:** scikit-learn, pandas, matplotlib
-**Mobile:** Flutter, React Native, Expo
-**Tools:** Git, Google Colab, Xcode
+- **Languages:** Python, Dart, TypeScript, SQL (basic)
+- **Computer vision:** YOLOv8, Ultralytics, OpenCV, NumPy, Roboflow
+- **ML tooling:** scikit-learn, pandas, matplotlib
+- **Mobile:** Flutter, React Native, Expo
+- **Tools:** Git, Google Colab, Xcode
 
 ## Contact
 
